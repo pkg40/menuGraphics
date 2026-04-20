@@ -1,0 +1,38 @@
+{
+  "name": "menuGraphics",
+  "version": "1.0.0",
+  "description": "Menu graphics library for motor controller display system",
+  "keywords": ["menu", "graphics", "display", "tft", "ssd1306"],
+  "authors": [
+    {
+      "name": "Peter K Green",
+      "email": "pkg40@yahoo.com"
+    }
+  ],
+  "license": "MIT",
+  "homepage": "",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "frameworks": ["arduino", "espidf"],
+  "platforms": ["espressif32"],
+  "build": {
+    "srcDir": "src",
+    "includeDir": "src",
+    "flags": ["-I."],
+    "srcFilter": [
+      "+<*>",
+      "+<*.c>",
+      "+<*.cpp>",
+      "+<*.h>",
+      "+<*.hpp>"
+    ]
+  },
+  "export": {
+    "include": [
+      "src/*",
+      "*.h"
+    ]
+  }
+}
