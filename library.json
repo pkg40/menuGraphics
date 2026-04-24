@@ -1,0 +1,36 @@
+{
+  "name": "menuGraphics",
+  "version": "1.1.0",
+  "description": "Generic GUI/menu graphics library: rendering primitives, fonts, vlw icons. Display-driver-agnostic.",
+  "keywords": ["menu", "graphics", "display", "gui", "fonts"],
+  "authors": [
+    {
+      "name": "Peter K Green",
+      "email": "pkg40@yahoo.com"
+    }
+  ],
+  "license": "MIT",
+  "frameworks": ["arduino", "espidf"],
+  "platforms": ["espressif32"],
+  "build": {
+    "srcDir": "src",
+    "includeDir": "src",
+    "flags": ["-I."],
+    "srcFilter": [
+      "+<*>",
+      "+<*.c>",
+      "+<*.cpp>",
+      "+<*.h>",
+      "+<*.hpp>"
+    ]
+  },
+  "export": {
+    "include": [
+      "src/*",
+      "fonts/*",
+      "vlwfont/*",
+      "library.json",
+      "README.md"
+    ]
+  }
+}
